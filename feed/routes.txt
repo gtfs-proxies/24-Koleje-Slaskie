@@ -100,7 +100,6 @@ Częstochowa - Zwardoń,S1/S5,1#,2,1#62653_76869,,
 Częstochowa - Łazy,S1,0#,2,0#62653_75200,FF0000,FFFFFF
 Częstochowa - Łazy,S1,1#,2,1#62653_75200,FF0000,FFFFFF
 Dąbrowa Górnicza - Gliwice,S1,0#,2,0#74583_69708,FF0000,FFFFFF
-Dąbrowa Górnicza - Racibórz,POCIĄG,1#,2,1#74583_68700,,
 Dąbrowa Górnicza - Zawiercie,S1,0#,2,0#74583_75309,FF0000,FFFFFF
 Dąbrowa Górnicza - Zawiercie,S1,1#,2,1#74583_75309,FF0000,FFFFFF
 Dąbrowa Górnicza Ząbkowice - Gliwice,S1,0#,2,0#74500_69708,FF0000,FFFFFF
@@ -239,7 +238,6 @@ Racibórz - Bielsko-Biała Główna,S7/S72,0#,2,0#68700_76109,,
 Racibórz - Bielsko-Biała Główna,S72,1#,2,1#68700_76109,8C008C,FFFFFF
 Racibórz - Chałupki,S78,0#,2,0#68700_67900,828C96,FFFFFF
 Racibórz - Chałupki,S78,1#,2,1#68700_67900,828C96,FFFFFF
-Racibórz - Dąbrowa Górnicza,POCIĄG,1#,2,1#68700_74583,,
 Racibórz - Gliwice,S7/S17,0#,2,0#68700_69708,,
 Racibórz - Katowice,S7,0#,2,0#68700_73312,0096FF,FFFFFF
 Racibórz - Katowice,S7,1#,2,1#68700_73312,0096FF,FFFFFF
