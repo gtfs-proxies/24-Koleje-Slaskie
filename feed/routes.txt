@@ -36,6 +36,7 @@ Chałupki - Rybnik,S71,0#,2,0#67900_68205,0096FF,FFFFFF
 Chorzew Siemkowice - Bytom,S82,0#,2,0#72058_72306,,
 Chorzew Siemkowice - Chorzów Batory,S82,0#,2,0#72058_73106,,
 Chorzew Siemkowice - Chorzów Batory,S82,1#,2,1#72058_73106,,
+Chorzew Siemkowice - Kalety,S82,1#,2,1#72058_72108,,
 Chorzew Siemkowice - Katowice,S82,1#,2,1#72058_73312,,
 Chorzów Batory - Chorzew Siemkowice,S82,0#,2,0#73106_72058,,
 Chorzów Batory - Chorzew Siemkowice,S82,1#,2,1#73106_72058,,
@@ -80,6 +81,7 @@ Częstochowa - Chorzów Batory,S9,0#,2,0#62653_73106,,
 Częstochowa - Chorzów Batory,S9,1#,2,1#62653_73106,,
 Częstochowa - Gliwice,S1,0#,2,0#62653_69708,FF0000,FFFFFF
 Częstochowa - Gliwice,S1,1#,2,1#62653_69708,FF0000,FFFFFF
+Częstochowa - Katowice,S1,1#,2,1#62653_73312,FF0000,FFFFFF
 Częstochowa - Katowice,S9,0#,2,0#62653_73312,,
 Częstochowa - Kraków Główny,S34,0#,2,0#62653_80416,,
 Częstochowa - Kraków Główny,S34,1#,2,1#62653_80416,,
@@ -133,6 +135,7 @@ Goleszów - Cieszyn,S62,0#,2,0#76901_75655,009600,FFFFFF
 Goleszów - Cieszyn,S62,1#,2,1#76901_75655,009600,FFFFFF
 Goleszów - Wisła Głębce,S6,1#,2,1#76901_77040,009600,FFFFFF
 Goleszów - Wisła Głębce,S62,0#,2,0#76901_77040,009600,FFFFFF
+Kalety - Chorzew Siemkowice,S82,1#,2,1#72108_72058,,
 Katowice - Bielsko-Biała Główna,S5,0#,2,0#73312_76109,FFB900,FFFFFF
 Katowice - Bohumin,S71,0#,2,0#73312_179223,0096FF,FFFFFF
 Katowice - Bohumin,S71,1#,2,1#73312_179223,0096FF,FFFFFF
@@ -145,6 +148,7 @@ Katowice - Cieszyn,S62,1#,2,1#73312_75655,009600,FFFFFF
 Katowice - Czechowice-Dziedzice,S5,0#,2,0#73312_76000,FFB900,FFFFFF
 Katowice - Czechowice-Dziedzice,S5,1#,2,1#73312_76000,FFB900,FFFFFF
 Katowice - Częstochowa,S1,0#,2,0#73312_62653,FF0000,FFFFFF
+Katowice - Częstochowa,S1,1#,2,1#73312_62653,FF0000,FFFFFF
 Katowice - Gliwice,S1,0#,2,0#73312_69708,FF0000,FFFFFF
 Katowice - Gliwice,S1,1#,2,1#73312_69708,FF0000,FFFFFF
 Katowice - Katowice Ligota,S7,0#,2,0#73312_72900,0096FF,FFFFFF
