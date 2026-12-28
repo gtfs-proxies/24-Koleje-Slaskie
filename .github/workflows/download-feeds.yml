@@ -11,14 +11,16 @@ on:
 
 env:
   FEED_NAME: "24-Koleje-Slaskie"
+
 concurrency:
   group: download-feeds-${{ github.ref }}
   cancel-in-progress: false
+
 jobs:
+  # Builds the feed with gtfs-feed-builder and publishes it, then adds the experimental feed.
   download:
     permissions:
-      # Give the default GITHUB_TOKEN write permission to commit and push the
-      # added or changed files to the repository.
+      # Required to commit the changed feed and to publish GitHub releases.
       contents: write
     runs-on: ubuntu-latest
 
@@ -26,133 +28,180 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.head_ref }}
-          fetch-depth: 0
 
       - name: Calculate version
         id: version
         run: |
-          YEAR=$(date +'%Y')
-          LAST_TAG=$(git tag -l "${YEAR}.*" | sort -V | tail -1)
-          if [ -z "$LAST_TAG" ]; then
-            VERSION="${YEAR}.1"
-          else
-            NUM=$(echo "$LAST_TAG" | cut -d. -f2)
-            NUM=$((NUM + 1))
-            VERSION="${YEAR}.${NUM}"
-          fi
-          echo "VERSION=${VERSION}" >> $GITHUB_OUTPUT
+          VERSION=$(bash get-next-version.sh)
+          echo "VERSION=${VERSION}" >> "$GITHUB_OUTPUT"
 
-      - name: Restore cached feed
-        id: cache-feed-restore
+      # Around the change of timetables in December, the archives of both years are needed.
+      - name: Restore cached feeds
         uses: actions/cache/restore@v5
         with:
           path: /tmp/${{ env.FEED_NAME }}/original/
-          key: feed-${{ steps.version.outputs.VERSION }}-${{ github.run_number }}
-          restore-keys: |
-            feed-${{ steps.version.outputs.VERSION }}-
-            feed-
-
-      - name: Set up Go
-        uses: actions/setup-go@v4
-        with:
-          go-version: '1.20'
-
-      - name: Install gtfstidy
-        id: install-gtfstidy
-        run: go install github.com/patrickbr/gtfstidy@latest
+          # A saved cache never changes, so every run needs its own key.
+          key: feed-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: feed-
 
       - name: Download GTFS feeds
         run: bash download.sh
-      
-      - name: Save feed
-        id: cache-feed-save
+
+      - name: Save feeds
         uses: actions/cache/save@v5
         with:
           path: /tmp/${{ env.FEED_NAME }}/original/
-          key: feed-${{ steps.version.outputs.VERSION }}-${{ github.run_number }}
-
-      - name: Run gtfstidy
-        id: run-gtfstidy
-        run: gtfstidy -WSCRmTcsOD --keep-service-ids -o /tmp/${{ env.FEED_NAME }}/tidied.zip /tmp/${{ env.FEED_NAME }}/original/*.zip
-
-      - name: Extract feed dates
-        id: feed-dates
-        run: |
-          unzip -q /tmp/${{ env.FEED_NAME }}/tidied.zip -d /tmp/${{ env.FEED_NAME }}/extract/
-          START_DATE=$(grep -m1 '^' /tmp/${{ env.FEED_NAME }}/extract/calendar.txt | cut -d, -f8 | tail -1 | cut -d, -f1)
-          END_DATE=$(tail -1 /tmp/${{ env.FEED_NAME }}/extract/calendar.txt | cut -d, -f9)
-          echo "START_DATE=${START_DATE}" >> $GITHUB_OUTPUT
-          echo "END_DATE=${END_DATE}" >> $GITHUB_OUTPUT
+          key: feed-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Unzip GTFS feeds
         run: bash unzip.sh
 
-      - name: Generate feed_info.txt
+      - name: Install gtfs-feed-builder
+        env:
+          # Update both together; the checksum is published next to the binary.
+          BUILDER_VERSION: v0.5.0
+          BUILDER_SHA256: "17f18e2b2bcb6c374594ede4761e494de047c1969fe51f608c6b799741ced708"
         run: |
-          cat > feed/feed_info.txt << 'EOF'
-          feed_publisher_name,feed_publisher_url,feed_lang,feed_version,feed_start_date,feed_end_date
-          GTFS Proxies (Koleje Śląskie),https://github.com/gtfs-proxies,pl,${{ steps.version.outputs.VERSION }},${{ steps.feed-dates.outputs.START_DATE }},${{ steps.feed-dates.outputs.END_DATE }}
-          EOF
+          BUILDER="/tmp/$FEED_NAME/gtfs-feed-builder"
+          curl --fail --silent --show-error --location --retry 3 --max-time 120 \
+            "https://github.com/gtfs-proxies/gtfs-feed-builder/releases/download/$BUILDER_VERSION/gtfs-feed-builder-x86_64-linux" \
+            -o "$BUILDER"
+          echo "$BUILDER_SHA256  $BUILDER" | sha256sum --check
+          chmod +x "$BUILDER"
 
-      - name: Generate attribution.txt
+      - name: Build the feed
+        id: build
+        env:
+          VERSION: ${{ steps.version.outputs.VERSION }}
         run: |
-          cat > feed/attribution.txt << 'EOF'
-          organization_name,attribution_url,is_producer,is_operator,is_authority
-          Koleje Śląskie,https://www.kolejeslaskie.pl,1,1,1
-          GTFS Proxies,https://github.com/gtfs-proxies,0,0,0
-          EOF
+          RELEASE_DIR=$(mktemp -d "/tmp/$FEED_NAME/release.XXXXXX")
+          ARCHIVE="$RELEASE_DIR/$FEED_NAME.zip"
+          REPORT="/tmp/$FEED_NAME/report.json"
+          "/tmp/$FEED_NAME/gtfs-feed-builder" --config feed.toml --output "$ARCHIVE" \
+            --feed-version "$VERSION" --keep-past-days 7 --require-days 7 \
+            --report "$REPORT" "/tmp/$FEED_NAME/original/"*.zip
+          unzip -tq "$ARCHIVE"
+          jq -r '.warnings[] | "::warning::\(.)"' "$REPORT"
+          echo "directory=$RELEASE_DIR" >> "$GITHUB_OUTPUT"
+          echo "archive=$ARCHIVE" >> "$GITHUB_OUTPUT"
 
-      - name: Check if monthly release needed
-        id: check-monthly
-        run: |
-          LAST_TAG=$(git tag -l "2026.*" | sort -V | tail -1)
-          if [ -z "$LAST_TAG" ]; then
-            echo "FORCE_RELEASE=true" >> $GITHUB_OUTPUT
-          else
-            LAST_TAG_DATE=$(git log -1 --format=%ai "$LAST_TAG" | cut -d' ' -f1)
-            LAST_TAG_EPOCH=$(date -d "$LAST_TAG_DATE" +%s)
-            NOW_EPOCH=$(date +%s)
-            DAYS_DIFF=$(( (NOW_EPOCH - LAST_TAG_EPOCH) / 86400 ))
-            if [ $DAYS_DIFF -gt 30 ]; then
-              echo "FORCE_RELEASE=true" >> $GITHUB_OUTPUT
-            else
-              echo "FORCE_RELEASE=false" >> $GITHUB_OUTPUT
-            fi
-          fi
+      - name: Save the build report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: build-report
+          path: /tmp/${{ env.FEED_NAME }}/report.json
 
-      - name: Update VERSION file if needed
-        if: steps.check-monthly.outputs.FORCE_RELEASE == 'true'
-        run: |
-          echo "${{ steps.version.outputs.VERSION }}" > VERSION
-
+      # Keeps the history of the original feed.
       - uses: stefanzweifel/git-auto-commit-action@v5
-        id: auto-commit-action
         with:
           commit_message: Add new feeds (${{ steps.version.outputs.VERSION }})
-          file_pattern: |
-            feed/
-            VERSION
+          file_pattern: feed/
           branch: main
 
-      - name: Tag release
-        if: steps.auto-commit-action.outputs.changes_detected == 'true'
-        continue-on-error: true
+      # GitHub stops the schedule after 60 days without commits, and a timetable can stay the
+      # same for longer.
+      - name: Keep the schedule alive
         run: |
-          git tag ${{ steps.version.outputs.VERSION }}
-          git push origin ${{ steps.version.outputs.VERSION }}
+          if (( $(date +%s) - $(git log -1 --format=%ct) > 30 * 86400 )); then
+            git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit --allow-empty --message "Keep the schedule alive"
+            git push origin HEAD:main
+          fi
 
-      - name: Zip GTFS feeds
-        if: steps.auto-commit-action.outputs.changes_detected == 'true'
-        id: zip
-        run: zip -oj9 ${{ env.FEED_NAME }}.zip feed/*
+      - name: Publish GTFS release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.VERSION }}
+          ARCHIVE: ${{ steps.build.outputs.archive }}
+        run: |
+          # The commit with the original feed, if it has changed.
+          gh release create "$VERSION" "$ARCHIVE" \
+            --repo "$GITHUB_REPOSITORY" --target "$(git rev-parse HEAD)" \
+            --title "Release $VERSION" --notes "" --latest
 
-      - name: Create Release with Asset
-        if: steps.auto-commit-action.outputs.changes_detected == 'true'
-        uses: softprops/action-gh-release@v2
+      # Fails if the published feed differs from the original one.
+      - name: Compare the published feed with the original feed
+        env:
+          VERSION: ${{ steps.version.outputs.VERSION }}
+          ARCHIVE: ${{ steps.build.outputs.archive }}
+        shell: bash # with pipefail, so that tee does not hide a failure
+        run: |
+          printf '### Release %s compared with the original feed\n\n' "$VERSION" >> "$GITHUB_STEP_SUMMARY"
+          python3 compare-feeds.py "/tmp/$FEED_NAME/original" published="$ARCHIVE" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+
+      # The feed is published by now. If a step below fails, only the experimental file is
+      # missing from the release.
+      - name: Get current week
+        id: week
+        run: echo "WEEK=$(date -u +'%G-%V')" >> "$GITHUB_OUTPUT"
+
+      - name: Restore cached railway tracks
+        id: cache-tracks-restore
+        uses: actions/cache/restore@v5
         with:
-          tag_name: ${{ steps.version.outputs.VERSION }}
-          name: Release ${{ steps.version.outputs.VERSION }}
-          draft: false
-          prerelease: false
-          files: ${{ env.FEED_NAME }}.zip
-          fail_on_unmatched_files: true
+          path: /tmp/${{ env.FEED_NAME }}/tracks.osm.pbf
+          # New tracks once a week, or if the list of regions changes.
+          key: tracks-${{ steps.week.outputs.WEEK }}-${{ hashFiles('download-tracks.sh') }}
+          restore-keys: tracks-
+
+      # If this fails, the tracks of an earlier week are used, and the next run tries again.
+      - name: Download railway tracks from OpenStreetMap
+        id: download-tracks
+        if: steps.cache-tracks-restore.outputs.cache-hit != 'true'
+        continue-on-error: true
+        timeout-minutes: 45
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends osmium-tool
+          bash download-tracks.sh "/tmp/$FEED_NAME/tracks.osm.pbf"
+
+      - name: Save railway tracks
+        if: steps.download-tracks.outcome == 'success'
+        uses: actions/cache/save@v5
+        with:
+          path: /tmp/${{ env.FEED_NAME }}/tracks.osm.pbf
+          key: ${{ steps.cache-tracks-restore.outputs.cache-primary-key }}
+
+      - name: Build the experimental feed
+        id: build-experimental
+        timeout-minutes: 15
+        env:
+          VERSION: ${{ steps.version.outputs.VERSION }}
+          RELEASE_DIR: ${{ steps.build.outputs.directory }}
+        run: |
+          ARCHIVE="$RELEASE_DIR/$FEED_NAME-osm-experimental.zip"
+          REPORT="/tmp/$FEED_NAME/report-osm-experimental.json"
+          # The same options as for the normal feed, and --osm.
+          "/tmp/$FEED_NAME/gtfs-feed-builder" --config feed.toml --output "$ARCHIVE" \
+            --feed-version "$VERSION" --keep-past-days 7 --require-days 7 \
+            --report "$REPORT" --osm "/tmp/$FEED_NAME/tracks.osm.pbf" "/tmp/$FEED_NAME/original/"*.zip
+          unzip -tq "$ARCHIVE"
+          jq '.rail' "$REPORT"
+          echo "archive=$ARCHIVE" >> "$GITHUB_OUTPUT"
+
+      - name: Save the experimental build report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: build-report-osm-experimental
+          path: /tmp/${{ env.FEED_NAME }}/report-osm-experimental.json
+
+      # Unlike the normal feed, this one is not published if it differs from the original one.
+      - name: Compare the experimental feed with the original feed
+        env:
+          ARCHIVE: ${{ steps.build-experimental.outputs.archive }}
+        shell: bash # with pipefail, so that tee does not hide a failure
+        run: |
+          printf '\n### Experimental feed with shapes from OpenStreetMap\n\n' >> "$GITHUB_STEP_SUMMARY"
+          python3 compare-feeds.py "/tmp/$FEED_NAME/original" experimental="$ARCHIVE" |
+            tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Add the experimental feed to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.VERSION }}
+          ARCHIVE: ${{ steps.build-experimental.outputs.archive }}
+        run: |
+          gh release upload "$VERSION" "$ARCHIVE#Experimental: shapes follow OpenStreetMap" \
+            --repo "$GITHUB_REPOSITORY"

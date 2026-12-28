@@ -1,0 +1,19 @@
+# Rules for building the Koleje Śląskie feed with gtfs-feed-builder. Its README explains
+# every option: https://github.com/gtfs-proxies/gtfs-feed-builder
+
+[feed_info]
+publisher_name = "GTFS Proxies (Koleje Śląskie)"
+publisher_url = "https://github.com/gtfs-proxies"
+lang = "pl"
+contact_url = "https://github.com/gtfs-proxies/24-Koleje-Slaskie"
+
+[[attribution]]
+organization_name = "Koleje Śląskie"
+url = "https://www.kolejeslaskie.pl"
+producer = true
+operator = true
+authority = true
+
+[[attribution]]
+organization_name = "GTFS Proxies"
+url = "https://github.com/gtfs-proxies"
