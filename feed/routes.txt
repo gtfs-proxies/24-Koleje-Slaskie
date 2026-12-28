@@ -1,366 +1,151 @@
-route_long_name,route_short_name,agency_id,route_type,route_id,route_color,route_text_color
-Bielsko-Biała Główna - Czechowice-Dziedzice,POCIĄG,0#,2,0#76109_76000,,
-Bielsko-Biała Główna - Częstochowa,S5/S1,0#,2,0#76109_62653,,
-Bielsko-Biała Główna - Katowice,S5,0#,2,0#76109_73312,FFB900,FFFFFF
-Bielsko-Biała Główna - Racibórz,S72,1#,2,1#76109_68700,8C008C,FFFFFF
-Bielsko-Biała Główna - Racibórz,S72/S7,0#,2,0#76109_68700,,
-Bielsko-Biała Główna - Rybnik,S72,0#,2,0#76109_68205,8C008C,FFFFFF
-Bielsko-Biała Główna - Rybnik,S72,1#,2,1#76109_68205,8C008C,FFFFFF
-Bielsko-Biała Główna - Wisła Głębce,S5/S6,1#,2,1#76109_77040,,
-Bielsko-Biała Główna - Zwardoń,S5,0#,2,0#76109_76869,FFB900,FFFFFF
-Bielsko-Biała Główna - Zwardoń,S5,1#,2,1#76109_76869,FFB900,FFFFFF
-Bielsko-Biała Główna - Żywiec,S5,0#,2,0#76109_76604,FFB900,FFFFFF
-Bohumin - Katowice,S71,0#,2,0#179223_73312,0096FF,FFFFFF
-Bohumin - Katowice,S71,1#,2,1#179223_73312,0096FF,FFFFFF
-Bohumin - Katowice Ligota,S71,0#,2,0#179223_72900,0096FF,FFFFFF
-Bohumin - Katowice Piotrowice,S71,0#,2,0#179223_72967,0096FF,FFFFFF
-Bohumin - Orzesze,S71,0#,2,0#179223_69005,0096FF,FFFFFF
-Bytom - Chorzew Siemkowice,S82,0#,2,0#72306_72058,,
-Bytom - Częstochowa,S9,0#,2,0#72306_62653,,
-Bytom - Dąbrowa Górnicza Ząbkowice,S1,0#,2,0#72306_74500,FF0000,FFFFFF
-Bytom - Gliwice,S18,0#,2,0#72306_69708,CC0066,FFFFFF
-Bytom - Gliwice,S18,1#,2,1#72306_69708,CC0066,FFFFFF
-Bytom - Kłobuck,S82,0#,2,0#72306_71944,,
-Bytom - Lubliniec,S8,0#,2,0#72306_71407,000096,FFFFFF
-Bytom - Lubliniec,S8,1#,2,1#72306_71407,000096,FFFFFF
-Bytom - Tarnowskie Góry,S8,0#,2,0#72306_71001,000096,FFFFFF
-Bytom - Zawiercie,S9,0#,2,0#72306_75309,,
-Chałupki - Katowice,S71,0#,2,0#67900_73312,0096FF,FFFFFF
-Chałupki - Katowice,S71,1#,2,1#67900_73312,0096FF,FFFFFF
-Chałupki - Katowice Ligota,S71,0#,2,0#67900_72900,0096FF,FFFFFF
-Chałupki - Katowice Piotrowice,S71,0#,2,0#67900_72967,0096FF,FFFFFF
-Chałupki - Orzesze,S71,0#,2,0#67900_69005,0096FF,FFFFFF
-Chałupki - Racibórz,S78,0#,2,0#67900_68700,828C96,FFFFFF
-Chałupki - Racibórz,S78,1#,2,1#67900_68700,828C96,FFFFFF
-Chałupki - Rybnik,S71,0#,2,0#67900_68205,0096FF,FFFFFF
-Chorzew Siemkowice - Bytom,S82,0#,2,0#72058_72306,,
-Chorzew Siemkowice - Chorzów Batory,S82,0#,2,0#72058_73106,,
-Chorzew Siemkowice - Chorzów Batory,S82,1#,2,1#72058_73106,,
-Chorzew Siemkowice - Kalety,S82,1#,2,1#72058_72108,,
-Chorzew Siemkowice - Katowice,S82,1#,2,1#72058_73312,,
-Chorzów Batory - Chorzew Siemkowice,S82,0#,2,0#73106_72058,,
-Chorzów Batory - Chorzew Siemkowice,S82,1#,2,1#73106_72058,,
-Chorzów Batory - Częstochowa,S9,0#,2,0#73106_62653,,
-Chorzów Batory - Częstochowa,S9,1#,2,1#73106_62653,,
-Chorzów Batory - Dąbrowa Górnicza,S1,1#,2,1#73106_74583,FF0000,FFFFFF
-Chorzów Batory - Kłobuck,S82,0#,2,0#73106_71944,,
-Chorzów Batory - Kłobuck,S82,1#,2,1#73106_71944,,
-Chorzów Batory - Lubliniec,S8,0#,2,0#73106_71407,000096,FFFFFF
-Chorzów Batory - Lubliniec,S8,1#,2,1#73106_71407,000096,FFFFFF
-Chorzów Batory - Tarnowskie Góry,S8,0#,2,0#73106_71001,000096,FFFFFF
-Chorzów Batory - Zawiercie,S9,0#,2,0#73106_75309,,
-Chorzów Batory - Zduńska Wola,S82,1#,2,1#73106_19430,,
-Chybie - Cieszyn,S61,0#,2,0#75796_75655,1D6434,FFFFFF
-Chybie Mnich - Żory,S77,1#,2,1#75820_69203,,
-Cieszyn - Chybie,S61,0#,2,0#75655_75796,1D6434,FFFFFF
-Cieszyn - Czechowice-Dziedzice,S61,0#,2,0#75655_76000,1D6434,FFFFFF
-Cieszyn - Czechowice-Dziedzice,S61,1#,2,1#75655_76000,1D6434,FFFFFF
-Cieszyn - Goleszów,S62,1#,2,1#75655_76901,009600,FFFFFF
-Cieszyn - Goleszów,S62/S6,0#,2,0#75655_76901,,
-Cieszyn - Katowice,S6,0#,2,0#75655_73312,009600,FFFFFF
-Cieszyn - Katowice,S62,1#,2,1#75655_73312,009600,FFFFFF
-Cieszyn - Pierściec,S62,0#,2,0#75655_75762,009600,FFFFFF
-Cieszyn - Pierściec,S62,1#,2,1#75655_75762,009600,FFFFFF
-Cieszyn - Skoczów,S62,0#,2,0#75655_75788,009600,FFFFFF
-Cieszyn - Skoczów,S62,1#,2,1#75655_75788,009600,FFFFFF
-Cieszyn - Wisła Głębce,S62/S6,0#,2,0#75655_77040,,
-Cieszyn - Wisła Głębce,S62/S6,1#,2,1#75655_77040,,
-Czechowice-Dziedzice - Bielsko-Biała Główna,POCIĄG,0#,2,0#76000_76109,,
-Czechowice-Dziedzice - Cieszyn,S61,0#,2,0#76000_75655,1D6434,FFFFFF
-Czechowice-Dziedzice - Cieszyn,S61,1#,2,1#76000_75655,1D6434,FFFFFF
-Czechowice-Dziedzice - Katowice,S5,0#,2,0#76000_73312,FFB900,FFFFFF
-Czechowice-Dziedzice - Racibórz,S72/S7,0#,2,0#76000_68700,,
-Czechowice-Dziedzice - Skoczów,S6,0#,2,0#76000_75788,009600,FFFFFF
-Czechowice-Dziedzice - Wisła Głębce,S6,0#,2,0#76000_77040,009600,FFFFFF
-Czechowice-Dziedzice - Wisła Głębce,S6,1#,2,1#76000_77040,009600,FFFFFF
-Czechowice-Dziedzice - Zwardoń,S5,0#,2,0#76000_76869,FFB900,FFFFFF
-Czechowice-Dziedzice - Żywiec,KSL,0#,2,0#76000_76604,,
-Częstochowa - Bielsko-Biała Główna,S1/S5,0#,2,0#62653_76109,,
-Częstochowa - Bytom,S9,0#,2,0#62653_72306,,
-Częstochowa - Chorzów Batory,S9,0#,2,0#62653_73106,,
-Częstochowa - Chorzów Batory,S9,1#,2,1#62653_73106,,
-Częstochowa - Gliwice,S1,0#,2,0#62653_69708,FF0000,FFFFFF
-Częstochowa - Gliwice,S1,1#,2,1#62653_69708,FF0000,FFFFFF
-Częstochowa - Katowice,S1,1#,2,1#62653_73312,FF0000,FFFFFF
-Częstochowa - Katowice,S9,0#,2,0#62653_73312,,
-Częstochowa - Kraków Główny,S34,0#,2,0#62653_80416,,
-Częstochowa - Kraków Główny,S34,1#,2,1#62653_80416,,
-Częstochowa - Kraków Płaszów,S34,0#,2,0#62653_79905,,
-Częstochowa - Kraków Płaszów,S34,1#,2,1#62653_79905,,
-Częstochowa - Lubliniec,S13,0#,2,0#62653_71407,00D29B,FFFFFF
-Częstochowa - Lubliniec,S13,1#,2,1#62653_71407,00D29B,FFFFFF
-Częstochowa - Sosnowiec Główny,AIR,0#,2,0#62653_74658,,
-Częstochowa - Sucha Beskidzka,S51,1#,2,1#62653_78402,,FFB900
-Częstochowa - Tarnowskie Góry,S9,0#,2,0#62653_71001,,
-Częstochowa - Tarnowskie Góry,S9,1#,2,1#62653_71001,,
-Częstochowa - Wisła Głębce,S1/S6,0#,2,0#62653_77040,,
-Częstochowa - Wisła Głębce,S1/S6,1#,2,1#62653_77040,,
-Częstochowa - Zakopane,S51,0#,2,0#62653_79020,,FFB900
-Częstochowa - Zakopane,S51,1#,2,1#62653_79020,,FFB900
-Częstochowa - Zwardoń,S1/S5,0#,2,0#62653_76869,,
-Częstochowa - Zwardoń,S1/S5,1#,2,1#62653_76869,,
-Częstochowa - Łazy,S1,0#,2,0#62653_75200,FF0000,FFFFFF
-Częstochowa - Łazy,S1,1#,2,1#62653_75200,FF0000,FFFFFF
-Dąbrowa Górnicza - Gliwice,S1,0#,2,0#74583_69708,FF0000,FFFFFF
-Dąbrowa Górnicza - Zawiercie,S1,0#,2,0#74583_75309,FF0000,FFFFFF
-Dąbrowa Górnicza - Zawiercie,S1,1#,2,1#74583_75309,FF0000,FFFFFF
-Dąbrowa Górnicza Ząbkowice - Gliwice,S1,0#,2,0#74500_69708,FF0000,FFFFFF
-Dąbrowa Górnicza Ząbkowice - Gliwice,S1,1#,2,1#74500_69708,FF0000,FFFFFF
-Dąbrowa Górnicza Ząbkowice - Łazy,KSL,0#,2,0#74500_75200,,
-Gliwice - Bytom,S18,0#,2,0#69708_72306,CC0066,FFFFFF
-Gliwice - Bytom,S18,1#,2,1#69708_72306,CC0066,FFFFFF
-Gliwice - Chorzów Batory,S1,1#,2,1#69708_73106,FF0000,FFFFFF
-Gliwice - Częstochowa,S1,0#,2,0#69708_62653,FF0000,FFFFFF
-Gliwice - Częstochowa,S1,1#,2,1#69708_62653,FF0000,FFFFFF
-Gliwice - Dąbrowa Górnicza,S1,0#,2,0#69708_74583,FF0000,FFFFFF
-Gliwice - Dąbrowa Górnicza,S1,1#,2,1#69708_74583,FF0000,FFFFFF
-Gliwice - Dąbrowa Górnicza Ząbkowice,S1,0#,2,0#69708_74500,FF0000,FFFFFF
-Gliwice - Dąbrowa Górnicza Ząbkowice,S1,1#,2,1#69708_74500,FF0000,FFFFFF
-Gliwice - Katowice,S1,0#,2,0#69708_73312,FF0000,FFFFFF
-Gliwice - Katowice,S1,1#,2,1#69708_73312,FF0000,FFFFFF
-Gliwice - Katowice Zawodzie,S1,1#,2,1#69708_73619,FF0000,FFFFFF
-Gliwice - Racibórz,S17/S7,0#,2,0#69708_68700,,
-Gliwice - Rybnik,S17,0#,2,0#69708_68205,,
-Gliwice - Rybnik,S17,1#,2,1#69708_68205,,
-Gliwice - Wisła Głębce,S76,0#,2,0#69708_77040,,8A5438
-Gliwice - Wisła Głębce,S76,1#,2,1#69708_77040,,8A5438
-Gliwice - Wodzisław Śląski,S17,0#,2,0#69708_68403,,
-Gliwice - Wodzisław Śląski,S17,1#,2,1#69708_68403,,
-Gliwice - Zawiercie,S1,0#,2,0#69708_75309,FF0000,FFFFFF
-Gliwice - Zawiercie,S1,1#,2,1#69708_75309,FF0000,FFFFFF
-Gliwice - Zebrzydowice,NA,0#,2,0#69708_75507,,
-Gliwice - Zwardoń,S75,0#,2,0#69708_76869,,8A5438
-Gliwice - Zwardoń,S75,1#,2,1#69708_76869,,8A5438
-Goleszów - Cieszyn,S62,0#,2,0#76901_75655,009600,FFFFFF
-Goleszów - Cieszyn,S62,1#,2,1#76901_75655,009600,FFFFFF
-Goleszów - Wisła Głębce,S6,1#,2,1#76901_77040,009600,FFFFFF
-Goleszów - Wisła Głębce,S62,0#,2,0#76901_77040,009600,FFFFFF
-Kalety - Chorzew Siemkowice,S82,1#,2,1#72108_72058,,
-Katowice - Bielsko-Biała Główna,S5,0#,2,0#73312_76109,FFB900,FFFFFF
-Katowice - Bohumin,S71,0#,2,0#73312_179223,0096FF,FFFFFF
-Katowice - Bohumin,S71,1#,2,1#73312_179223,0096FF,FFFFFF
-Katowice - Chałupki,S71,0#,2,0#73312_67900,0096FF,FFFFFF
-Katowice - Chałupki,S71,1#,2,1#73312_67900,0096FF,FFFFFF
-Katowice - Chorzew Siemkowice,S82,0#,2,0#73312_72058,,
-Katowice - Chorzew Siemkowice,S82,1#,2,1#73312_72058,,
-Katowice - Cieszyn,S6/S62,0#,2,0#73312_75655,,
-Katowice - Cieszyn,S62,1#,2,1#73312_75655,009600,FFFFFF
-Katowice - Czechowice-Dziedzice,S5,0#,2,0#73312_76000,FFB900,FFFFFF
-Katowice - Czechowice-Dziedzice,S5,1#,2,1#73312_76000,FFB900,FFFFFF
-Katowice - Częstochowa,S1,0#,2,0#73312_62653,FF0000,FFFFFF
-Katowice - Częstochowa,S1,1#,2,1#73312_62653,FF0000,FFFFFF
-Katowice - Gliwice,S1,0#,2,0#73312_69708,FF0000,FFFFFF
-Katowice - Gliwice,S1,1#,2,1#73312_69708,FF0000,FFFFFF
-Katowice - Katowice Ligota,S7,0#,2,0#73312_72900,0096FF,FFFFFF
-Katowice - Katowice Piotrowice,S7,0#,2,0#73312_72967,0096FF,FFFFFF
-Katowice - Kraków Główny,S3,1#,2,1#73312_80416,FF66CC,FFFFFF
-Katowice - Kraków Płaszów,S3,0#,2,0#73312_79905,FF66CC,FFFFFF
-Katowice - Kraków Płaszów,S3,1#,2,1#73312_79905,FF66CC,FFFFFF
-Katowice - Leszczyny,S71,0#,2,0#73312_68064,0096FF,FFFFFF
-Katowice - Lubliniec,S8,0#,2,0#73312_71407,000096,FFFFFF
-Katowice - Lubliniec,S8,1#,2,1#73312_71407,000096,FFFFFF
-Katowice - Mikołów,S71,1#,2,1#73312_69062,0096FF,FFFFFF
-Katowice - Orzesze,S70,0#,2,0#73312_69005,,
-Katowice - Orzesze Jaśkowice,S70,0#,2,0#73312_68148,,
-Katowice - Oświęcim,S31,0#,2,0#73312_77107,000096,FFFFFF
-Katowice - Oświęcim,S31,1#,2,1#73312_77107,000096,FFFFFF
-Katowice - Racibórz,S7,0#,2,0#73312_68700,0096FF,FFFFFF
-Katowice - Racibórz,S7,1#,2,1#73312_68700,0096FF,FFFFFF
-Katowice - Tychy,S4,0#,2,0#73312_73700,FF7800,FFFFFF
-Katowice - Tychy Lodowisko,S4,0#,2,0#73312_242839,FF7800,FFFFFF
-Katowice - Tychy Lodowisko,S4,1#,2,1#73312_242839,FF7800,FFFFFF
-Katowice - Wisła Głębce,S6,0#,2,0#73312_77040,009600,FFFFFF
-Katowice - Wisła Głębce,S6,1#,2,1#73312_77040,009600,FFFFFF
-Katowice - Wisła Uzdrowisko,POCIĄG,0#,2,0#73312_76992,,
-Katowice - Wodzisław Śląski,S71,0#,2,0#73312_68403,0096FF,FFFFFF
-Katowice - Wodzisław Śląski,S71,1#,2,1#73312_68403,0096FF,FFFFFF
-Katowice - Węgierska Górka,S5,0#,2,0#73312_76737,FFB900,FFFFFF
-Katowice - Zakopane,S51,1#,2,1#73312_79020,,FFB900
-Katowice - Zduńska Wola,S82,1#,2,1#73312_19430,,
-Katowice - Zwardoń,S5,0#,2,0#73312_76869,FFB900,FFFFFF
-Katowice - Zwardoń,S5,1#,2,1#73312_76869,FFB900,FFFFFF
-Katowice - Żywiec,S5,0#,2,0#73312_76604,FFB900,FFFFFF
-Katowice - Żywiec,S5,1#,2,1#73312_76604,FFB900,FFFFFF
-Katowice Ligota - Bohumin,S71,0#,2,0#72900_179223,0096FF,FFFFFF
-Katowice Ligota - Chałupki,S71,0#,2,0#72900_67900,0096FF,FFFFFF
-Katowice Ligota - Katowice,KSL,0#,2,0#72900_73312,,
-Katowice Ligota - Racibórz,S7,0#,2,0#72900_68700,0096FF,FFFFFF
-Katowice Ligota - Tychy,S5,0#,2,0#72900_73700,FFB900,FFFFFF
-Katowice Ligota - Tychy Lodowisko,S4,0#,2,0#72900_242839,FF7800,FFFFFF
-Katowice Piotrowice - Bohumin,S71,0#,2,0#72967_179223,0096FF,FFFFFF
-Katowice Piotrowice - Chałupki,S71,0#,2,0#72967_67900,0096FF,FFFFFF
-Katowice Piotrowice - Orzesze,S70,0#,2,0#72967_69005,,
-Katowice Piotrowice - Racibórz,S7,0#,2,0#72967_68700,0096FF,FFFFFF
-Katowice Zawodzie - Gliwice,S1,1#,2,1#73619_69708,FF0000,FFFFFF
-Kraków Główny - Częstochowa,S34,0#,2,0#80416_62653,,
-Kraków Główny - Częstochowa,S34,1#,2,1#80416_62653,,
-Kraków Główny - Katowice,S3,1#,2,1#80416_73312,FF66CC,FFFFFF
-Kraków Główny - Racibórz,S3/S7,1#,2,1#80416_68700,,
-Kraków Płaszów - Częstochowa,S34,0#,2,0#79905_62653,,
-Kraków Płaszów - Częstochowa,S34,1#,2,1#79905_62653,,
-Kraków Płaszów - Katowice,S3,0#,2,0#79905_73312,FF66CC,FFFFFF
-Kraków Płaszów - Katowice,S3,1#,2,1#79905_73312,FF66CC,FFFFFF
-Kraków Płaszów - Racibórz,S3/S7,1#,2,1#79905_68700,,
-Kłobuck - Bytom,S82,0#,2,0#71944_72306,,
-Kłobuck - Chorzów Batory,S82,0#,2,0#71944_73106,,
-Kłobuck - Chorzów Batory,S82,1#,2,1#71944_73106,,
-Leszczyny - Chałupki,S71,0#,2,0#68064_67900,0096FF,FFFFFF
-Leszczyny - Katowice,S71,0#,2,0#68064_73312,0096FF,FFFFFF
-Leszczyny - Orzesze,S71,0#,2,0#68064_69005,0096FF,FFFFFF
-Lubliniec - Bytom,S8,0#,2,0#71407_72306,000096,FFFFFF
-Lubliniec - Bytom,S8,1#,2,1#71407_72306,000096,FFFFFF
-Lubliniec - Chorzów Batory,S8,0#,2,0#71407_73106,000096,FFFFFF
-Lubliniec - Chorzów Batory,S8,1#,2,1#71407_73106,000096,FFFFFF
-Lubliniec - Częstochowa,S13,0#,2,0#71407_62653,00D29B,FFFFFF
-Lubliniec - Częstochowa,S13,1#,2,1#71407_62653,00D29B,FFFFFF
-Lubliniec - Katowice,S8,0#,2,0#71407_73312,000096,FFFFFF
-Lubliniec - Katowice,S8,1#,2,1#71407_73312,000096,FFFFFF
-Mikołów - Katowice,S7,0#,2,0#69062_73312,0096FF,FFFFFF
-Mikołów - Katowice,S7,1#,2,1#69062_73312,0096FF,FFFFFF
-Mikołów - Wodzisław Śląski,S71,1#,2,1#69062_68403,0096FF,FFFFFF
-Mysłowice - Oświęcim,S31,0#,2,0#73502_77107,000096,FFFFFF
-Mysłowice - Oświęcim,S31,1#,2,1#73502_77107,000096,FFFFFF
-Orzesze - Bohumin,S71,0#,2,0#69005_179223,0096FF,FFFFFF
-Orzesze - Chałupki,S71,0#,2,0#69005_67900,0096FF,FFFFFF
-Orzesze - Katowice,S70,0#,2,0#69005_73312,,
-Orzesze - Leszczyny,S71,0#,2,0#69005_68064,0096FF,FFFFFF
-Orzesze - Racibórz,S7,0#,2,0#69005_68700,0096FF,FFFFFF
-Orzesze - Wodzisław Śląski,S71,0#,2,0#69005_68403,0096FF,FFFFFF
-Orzesze Jaśkowice - Katowice,S70,0#,2,0#68148_73312,,
-Orzesze Jaśkowice - Tychy,S74,0#,2,0#68148_73700,,
-Orzesze Jaśkowice - Tychy,S74,1#,2,1#68148_73700,,
-Oświęcim - Katowice,S31,0#,2,0#77107_73312,000096,FFFFFF
-Oświęcim - Katowice,S31,1#,2,1#77107_73312,000096,FFFFFF
-Oświęcim - Mysłowice,S31,0#,2,0#77107_73502,000096,FFFFFF
-Oświęcim - Mysłowice,S31,1#,2,1#77107_73502,000096,FFFFFF
-Pierściec - Cieszyn,S62,0#,2,0#75762_75655,009600,FFFFFF
-Pierściec - Cieszyn,S62,1#,2,1#75762_75655,009600,FFFFFF
-Pszczyna - Katowice,KSL,0#,2,0#75903_73312,,
-Pszczyna - Racibórz,S72,1#,2,1#75903_68700,8C008C,FFFFFF
-Pszczyna - Żory,KSL,1#,2,1#75903_69203,,
-Racibórz - Bielsko-Biała Główna,S7/S72,0#,2,0#68700_76109,,
-Racibórz - Bielsko-Biała Główna,S72,1#,2,1#68700_76109,8C008C,FFFFFF
-Racibórz - Chałupki,S78,0#,2,0#68700_67900,828C96,FFFFFF
-Racibórz - Chałupki,S78,1#,2,1#68700_67900,828C96,FFFFFF
-Racibórz - Gliwice,S7/S17,0#,2,0#68700_69708,,
-Racibórz - Katowice,S7,0#,2,0#68700_73312,0096FF,FFFFFF
-Racibórz - Katowice,S7,1#,2,1#68700_73312,0096FF,FFFFFF
-Racibórz - Katowice Ligota,S7,0#,2,0#68700_72900,0096FF,FFFFFF
-Racibórz - Katowice Piotrowice,S7,0#,2,0#68700_72967,0096FF,FFFFFF
-Racibórz - Kraków Główny,S7/S3,1#,2,1#68700_80416,,
-Racibórz - Kraków Płaszów,S7/S3,1#,2,1#68700_79905,,
-Racibórz - Mikołów,S7,1#,2,1#68700_69062,0096FF,FFFFFF
-Racibórz - Orzesze,S7,0#,2,0#68700_69005,0096FF,FFFFFF
-Racibórz - Pszczyna,S72,1#,2,1#68700_75903,8C008C,FFFFFF
-Racibórz - Rybnik,S7,0#,2,0#68700_68205,0096FF,FFFFFF
-Racibórz - Rybnik,S7,1#,2,1#68700_68205,0096FF,FFFFFF
-Racibórz - Wisła Głębce,S77,0#,2,0#68700_77040,,
-Racibórz - Wisła Głębce,S77,1#,2,1#68700_77040,,
-Racibórz - Żory,S7/S72,0#,2,0#68700_69203,,
-Racibórz - Żywiec,S72/S5,1#,2,1#68700_76604,,
-Rybnik - Bielsko-Biała Główna,S72,0#,2,0#68205_76109,8C008C,FFFFFF
-Rybnik - Bielsko-Biała Główna,S72,1#,2,1#68205_76109,8C008C,FFFFFF
-Rybnik - Chałupki,S71,0#,2,0#68205_67900,0096FF,FFFFFF
-Rybnik - Czechowice-Dziedzice,S72,0#,2,0#68205_76000,8C008C,FFFFFF
-Rybnik - Gliwice,S17,0#,2,0#68205_69708,,
-Rybnik - Gliwice,S17,1#,2,1#68205_69708,,
-Rybnik - Pszczyna,S72,1#,2,1#68205_75903,8C008C,FFFFFF
-Rybnik - Racibórz,S7,0#,2,0#68205_68700,0096FF,FFFFFF
-Rybnik - Racibórz,S7,1#,2,1#68205_68700,0096FF,FFFFFF
-Rybnik - Tychy,S74,0#,2,0#68205_73700,,
-Rybnik - Tychy,S74,1#,2,1#68205_73700,,
-Rybnik - Wodzisław Śląski,S71,0#,2,0#68205_68403,0096FF,FFFFFF
-Rybnik - Wodzisław Śląski,S71,1#,2,1#68205_68403,0096FF,FFFFFF
-Rybnik - Żory,S72,0#,2,0#68205_69203,8C008C,FFFFFF
-Rybnik - Żywiec,S72/S5,0#,2,0#68205_76604,,
-Skalite - Zwardoń,ZSSK,0#,2,0#179282_76869,,
-Skalite - Zwardoń,ZSSK,1#,2,1#179282_76869,,
-Skoczów - Cieszyn,S62,0#,2,0#75788_75655,009600,FFFFFF
-Skoczów - Cieszyn,S62,1#,2,1#75788_75655,009600,FFFFFF
-Skoczów - Czechowice-Dziedzice,S6,0#,2,0#75788_76000,009600,FFFFFF
-Skoczów - Katowice,S6,0#,2,0#75788_73312,009600,FFFFFF
-Sucha Beskidzka - Częstochowa,S51,1#,2,1#78402_62653,,FFB900
-Tarnowskie Góry - Częstochowa,S9,0#,2,0#71001_62653,,
-Tarnowskie Góry - Częstochowa,S9,1#,2,1#71001_62653,,
-Tychy - Cieszyn,S6/S62,0#,2,0#73700_75655,,
-Tychy - Katowice,S5,0#,2,0#73700_73312,FFB900,FFFFFF
-Tychy - Katowice,S5,1#,2,1#73700_73312,FFB900,FFFFFF
-Tychy - Orzesze Jaśkowice,S74,0#,2,0#73700_68148,,
-Tychy - Orzesze Jaśkowice,S74,1#,2,1#73700_68148,,
-Tychy - Rybnik,S74,0#,2,0#73700_68205,,
-Tychy - Rybnik,S74,1#,2,1#73700_68205,,
-Tychy - Tychy Lodowisko,S4,0#,2,0#73700_242839,FF7800,FFFFFF
-Tychy - Tychy Lodowisko,S4,1#,2,1#73700_242839,FF7800,FFFFFF
-Tychy - Wisła Głębce,S6,0#,2,0#73700_77040,009600,FFFFFF
-Tychy - Żywiec,S5,0#,2,0#73700_76604,FFB900,FFFFFF
-Tychy Lodowisko - Katowice,S4,0#,2,0#242839_73312,FF7800,FFFFFF
-Tychy Lodowisko - Katowice,S4,1#,2,1#242839_73312,FF7800,FFFFFF
-Tychy Lodowisko - Katowice Ligota,S4,0#,2,0#242839_72900,FF7800,FFFFFF
-Tychy Lodowisko - Tychy,S4,0#,2,0#242839_73700,FF7800,FFFFFF
-Tychy Lodowisko - Tychy,S4,1#,2,1#242839_73700,FF7800,FFFFFF
-Wisła Głębce - Bielsko-Biała Główna,S6/S5,1#,2,1#77040_76109,,
-Wisła Głębce - Cieszyn,S6/S62,0#,2,0#77040_75655,,
-Wisła Głębce - Cieszyn,S6/S62,1#,2,1#77040_75655,,
-Wisła Głębce - Czechowice-Dziedzice,S6,0#,2,0#77040_76000,009600,FFFFFF
-Wisła Głębce - Czechowice-Dziedzice,S6,1#,2,1#77040_76000,009600,FFFFFF
-Wisła Głębce - Częstochowa,S6/S1,0#,2,0#77040_62653,,
-Wisła Głębce - Częstochowa,S6/S1,1#,2,1#77040_62653,,
-Wisła Głębce - Gliwice,S76,0#,2,0#77040_69708,,8A5438
-Wisła Głębce - Gliwice,S76,1#,2,1#77040_69708,,8A5438
-Wisła Głębce - Goleszów,S6,1#,2,1#77040_76901,009600,FFFFFF
-Wisła Głębce - Goleszów,S62,0#,2,0#77040_76901,009600,FFFFFF
-Wisła Głębce - Katowice,S6,0#,2,0#77040_73312,009600,FFFFFF
-Wisła Głębce - Katowice,S6,1#,2,1#77040_73312,009600,FFFFFF
-Wisła Głębce - Racibórz,S77,0#,2,0#77040_68700,,
-Wisła Głębce - Racibórz,S77,1#,2,1#77040_68700,,
-Wisła Głębce - Tychy,S6,0#,2,0#77040_73700,009600,FFFFFF
-Wisła Uzdrowisko - Katowice,POCIĄG,0#,2,0#76992_73312,,
-Wodzisław Śląski - Gliwice,S17,0#,2,0#68403_69708,,
-Wodzisław Śląski - Gliwice,S17,1#,2,1#68403_69708,,
-Wodzisław Śląski - Katowice,S71,0#,2,0#68403_73312,0096FF,FFFFFF
-Wodzisław Śląski - Katowice,S71,1#,2,1#68403_73312,0096FF,FFFFFF
-Wodzisław Śląski - Katowice Ligota,S71,0#,2,0#68403_72900,0096FF,FFFFFF
-Wodzisław Śląski - Katowice Piotrowice,S71,0#,2,0#68403_72967,0096FF,FFFFFF
-Wodzisław Śląski - Orzesze,S71,0#,2,0#68403_69005,0096FF,FFFFFF
-Wodzisław Śląski - Rybnik,S71,0#,2,0#68403_68205,0096FF,FFFFFF
-Wodzisław Śląski - Rybnik,S71,1#,2,1#68403_68205,0096FF,FFFFFF
-Wodzisław Śląski - Żory,S71/S72,0#,2,0#68403_69203,,
-Węgierska Górka - Katowice,S5,0#,2,0#76737_73312,FFB900,FFFFFF
-Zakopane - Częstochowa,S51,0#,2,0#79020_62653,,FFB900
-Zakopane - Częstochowa,S51,1#,2,1#79020_62653,,FFB900
-Zakopane - Katowice,S51,1#,2,1#79020_73312,,FFB900
-Zawiercie - Bytom,S9,0#,2,0#75309_72306,,
-Zawiercie - Chorzów Batory,S9,0#,2,0#75309_73106,,
-Zawiercie - Dąbrowa Górnicza Ząbkowice,S1,0#,2,0#75309_74500,FF0000,FFFFFF
-Zawiercie - Gliwice,S1,0#,2,0#75309_69708,FF0000,FFFFFF
-Zawiercie - Gliwice,S1,1#,2,1#75309_69708,FF0000,FFFFFF
-Zduńska Wola - Chorzów Batory,S82,1#,2,1#19430_73106,,
-Zduńska Wola - Katowice,S82,1#,2,1#19430_73312,,
-Zebrzydowice - Gliwice,NA,0#,2,0#75507_69708,,
-Zwardoń - Bielsko-Biała Główna,S5,1#,2,1#76869_76109,FFB900,FFFFFF
-Zwardoń - Czechowice-Dziedzice,S5,0#,2,0#76869_76000,FFB900,FFFFFF
-Zwardoń - Częstochowa,S5/S1,0#,2,0#76869_62653,,
-Zwardoń - Częstochowa,S5/S1,1#,2,1#76869_62653,,
-Zwardoń - Gliwice,S75,0#,2,0#76869_69708,,8A5438
-Zwardoń - Gliwice,S75,1#,2,1#76869_69708,,8A5438
-Zwardoń - Katowice,S5,0#,2,0#76869_73312,FFB900,FFFFFF
-Zwardoń - Katowice,S5,1#,2,1#76869_73312,FFB900,FFFFFF
-Zwardoń - Skalite,ZSSK,0#,2,0#76869_179282,,
-Zwardoń - Skalite,ZSSK,1#,2,1#76869_179282,,
-Zwardoń - Tychy,S5,0#,2,0#76869_73700,FFB900,FFFFFF
-Zwardoń - Tychy,S5,1#,2,1#76869_73700,FFB900,FFFFFF
-Łazy - Częstochowa,S1,0#,2,0#75200_62653,FF0000,FFFFFF
-Łazy - Częstochowa,S1,1#,2,1#75200_62653,FF0000,FFFFFF
-Żory - Chybie Mnich,S76,1#,2,1#69203_75820,,8A5438
-Żory - Racibórz,S72/S7,0#,2,0#69203_68700,,
-Żory - Rybnik,S72,0#,2,0#69203_68205,8C008C,FFFFFF
-Żory - Wodzisław Śląski,S72/S71,0#,2,0#69203_68403,,
-Żywiec - Bielsko-Biała Główna,S5,0#,2,0#76604_76109,FFB900,FFFFFF
-Żywiec - Bielsko-Biała Główna,S5,1#,2,1#76604_76109,FFB900,FFFFFF
-Żywiec - Czechowice-Dziedzice,S5,0#,2,0#76604_76000,FFB900,FFFFFF
-Żywiec - Katowice,S5,0#,2,0#76604_73312,FFB900,FFFFFF
-Żywiec - Katowice,S5,1#,2,1#76604_73312,FFB900,FFFFFF
-Żywiec - Pszczyna,S5,0#,2,0#76604_75903,FFB900,FFFFFF
-Żywiec - Rybnik,S5/S72,1#,2,1#76604_68205,,
-Żywiec - Rybnik,S72,0#,2,0#76604_68205,8C008C,FFFFFF
-Żywiec - Tychy,S5,0#,2,0#76604_73700,FFB900,FFFFFF
+route_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+80416_73312,S3,"Kraków Główny - Katowice",2,FF66CC,FFFFFF
+80416_62653,S34,"Kraków Główny - Częstochowa",2,FFFFFF,000000
+79905_62653,S34,"Kraków Płaszów - Częstochowa",2,FFFFFF,000000
+79020_62653,S51,"Zakopane - Częstochowa",2,FFFFFF,FFB900
+79020_73312,S51,"Zakopane - Katowice",2,FFFFFF,FFB900
+78402_62653,S51,"Sucha Beskidzka - Częstochowa",2,FFFFFF,FFB900
+80416_68700,S3/S7,"Kraków Główny - Racibórz",2,FFFFFF,000000
+79905_73312,S3,"Kraków Płaszów - Katowice",2,FF66CC,FFFFFF
+79905_68700,S3/S7,"Kraków Płaszów - Racibórz",2,FFFFFF,000000
+77107_73502,S31,"Oświęcim - Mysłowice",2,000096,FFFFFF
+77107_73312,S31,"Oświęcim - Katowice",2,000096,FFFFFF
+62653_69708,S1,"Częstochowa - Gliwice",2,FF0000,FFFFFF
+69708_62653,S1,"Gliwice - Częstochowa",2,FF0000,FFFFFF
+71001_62653,S9,"Tarnowskie Góry - Częstochowa",2,FFFFFF,000000
+62653_71001,S9,"Częstochowa - Tarnowskie Góry",2,FFFFFF,000000
+73312_72058,S82,"Katowice - Chorzew Siemkowice",2,FFFFFF,000000
+73106_72058,S82,"Chorzów Batory - Chorzew Siemkowice",2,FFFFFF,000000
+73106_71944,S82,"Chorzów Batory - Kłobuck",2,FFFFFF,000000
+72058_73106,S82,"Chorzew Siemkowice - Chorzów Batory",2,FFFFFF,000000
+72058_73312,S82,"Chorzew Siemkowice - Katowice",2,FFFFFF,000000
+71944_73106,S82,"Kłobuck - Chorzów Batory",2,FFFFFF,000000
+73106_62653,S9,"Chorzów Batory - Częstochowa",2,FFFFFF,000000
+62653_73106,S9,"Częstochowa - Chorzów Batory",2,FFFFFF,000000
+72306_71407,S8,"Bytom - Lubliniec",2,000096,FFFFFF
+73312_71407,S8,"Katowice - Lubliniec",2,000096,FFFFFF
+73106_71407,S8,"Chorzów Batory - Lubliniec",2,000096,FFFFFF
+71407_73106,S8,"Lubliniec - Chorzów Batory",2,000096,FFFFFF
+71407_73312,S8,"Lubliniec - Katowice",2,000096,FFFFFF
+71407_72306,S8,"Lubliniec - Bytom",2,000096,FFFFFF
+62653_71407,S13,"Częstochowa - Lubliniec",2,00D29B,FFFFFF
+71407_62653,S13,"Lubliniec - Częstochowa",2,00D29B,FFFFFF
+62653_75200,S1,"Częstochowa - Łazy",2,FF0000,FFFFFF
+75200_62653,S1,"Łazy - Częstochowa",2,FF0000,FFFFFF
+69708_72306,S18,"Gliwice - Bytom",2,CC0066,FFFFFF
+72306_69708,S18,"Bytom - Gliwice",2,CC0066,FFFFFF
+75655_76000,S61,"Cieszyn - Czechowice-Dziedzice",2,1D6434,FFFFFF
+76000_75655,S61,"Czechowice-Dziedzice - Cieszyn",2,1D6434,FFFFFF
+75788_75655,S62,"Skoczów - Cieszyn",2,009600,FFFFFF
+76901_77040,S6,"Goleszów - Wisła Głębce",2,009600,FFFFFF
+76901_75655,S62,"Goleszów - Cieszyn",2,009600,FFFFFF
+75762_75655,S62,"Pierściec - Cieszyn",2,009600,FFFFFF
+77040_75655,S6/S62,"Wisła Głębce - Cieszyn",2,FFFFFF,000000
+75655_75788,S62,"Cieszyn - Skoczów",2,009600,FFFFFF
+75655_76901,S62,"Cieszyn - Goleszów",2,009600,FFFFFF
+77040_76901,S6,"Wisła Głębce - Goleszów",2,009600,FFFFFF
+75655_75762,S62,"Cieszyn - Pierściec",2,009600,FFFFFF
+75655_77040,S62/S6,"Cieszyn - Wisła Głębce",2,FFFFFF,000000
+73312_69708,S1,"Katowice - Gliwice",2,FF0000,FFFFFF
+75309_69708,S1,"Zawiercie - Gliwice",2,FF0000,FFFFFF
+74500_69708,S1,"Dąbrowa Górnicza Ząbkowice - Gliwice",2,FF0000,FFFFFF
+73619_69708,S1,"Katowice Zawodzie - Gliwice",2,FF0000,FFFFFF
+69708_73312,S1,"Gliwice - Katowice",2,FF0000,FFFFFF
+69708_74500,S1,"Gliwice - Dąbrowa Górnicza Ząbkowice",2,FF0000,FFFFFF
+69708_73619,S1,"Gliwice - Katowice Zawodzie",2,FF0000,FFFFFF
+69708_75309,S1,"Gliwice - Zawiercie",2,FF0000,FFFFFF
+69708_74583,S1,"Gliwice - Dąbrowa Górnicza",2,FF0000,FFFFFF
+74583_75309,S1,"Dąbrowa Górnicza - Zawiercie",2,FF0000,FFFFFF
+69708_73106,S1,"Gliwice - Chorzów Batory",2,FF0000,FFFFFF
+73106_74583,S1,"Chorzów Batory - Dąbrowa Górnicza",2,FF0000,FFFFFF
+73312_80416,S3,"Katowice - Kraków Główny",2,FF66CC,FFFFFF
+62653_80416,S34,"Częstochowa - Kraków Główny",2,FFFFFF,000000
+62653_79905,S34,"Częstochowa - Kraków Płaszów",2,FFFFFF,000000
+62653_79020,S51,"Częstochowa - Zakopane",2,FFFFFF,FFB900
+73312_79020,S51,"Katowice - Zakopane",2,FFFFFF,FFB900
+62653_78402,S51,"Częstochowa - Sucha Beskidzka",2,FFFFFF,FFB900
+68700_79905,S7/S3,"Racibórz - Kraków Płaszów",2,FFFFFF,000000
+73312_79905,S3,"Katowice - Kraków Płaszów",2,FF66CC,FFFFFF
+68700_80416,S7/S3,"Racibórz - Kraków Główny",2,FFFFFF,000000
+73312_77107,S31,"Katowice - Oświęcim",2,000096,FFFFFF
+73502_77107,S31,"Mysłowice - Oświęcim",2,000096,FFFFFF
+76869_179282,ZSSK,"Zwardoń - Skalite",2,FFFFFF,000000
+179282_76869,ZSSK,"Skalite - Zwardoń",2,FFFFFF,000000
+73312_62653,S1,"Katowice - Częstochowa",2,FF0000,FFFFFF
+68700_77040,S77,"Racibórz - Wisła Głębce",2,FFFFFF,000000
+73312_76604,S5,"Katowice - Żywiec",2,FFB900,FFFFFF
+62653_73312,S1,"Częstochowa - Katowice",2,FF0000,FFFFFF
+69062_73312,S7,"Mikołów - Katowice",2,0096FF,FFFFFF
+242839_73312,S4,"Tychy Lodowisko - Katowice",2,FF7800,FFFFFF
+73700_73312,S5,"Tychy - Katowice",2,FFB900,FFFFFF
+73312_242839,S4,"Katowice - Tychy Lodowisko",2,FF7800,FFFFFF
+76869_73312,S5,"Zwardoń - Katowice",2,FFB900,FFFFFF
+72058_72108,S82,"Chorzew Siemkowice - Kalety",2,FFFFFF,000000
+75655_73312,S62,"Cieszyn - Katowice",2,009600,FFFFFF
+73312_75655,S62,"Katowice - Cieszyn",2,009600,FFFFFF
+72108_72058,S82,"Kalety - Chorzew Siemkowice",2,FFFFFF,000000
+73312_76869,S5,"Katowice - Zwardoń",2,FFB900,FFFFFF
+73312_67900,S71,"Katowice - Chałupki",2,0096FF,FFFFFF
+68205_68700,S7,"Rybnik - Racibórz",2,0096FF,FFFFFF
+68700_73312,S7,"Racibórz - Katowice",2,0096FF,FFFFFF
+69203_75820,S76,"Żory - Chybie Mnich",2,FFFFFF,8A5438
+75820_69203,S77,"Chybie Mnich - Żory",2,FFFFFF,000000
+75903_69203,KSL,"Pszczyna - Żory",2,FFFFFF,000000
+75903_68700,S72,"Pszczyna - Racibórz",2,8C008C,FFFFFF
+76604_68205,S5/S72,"Żywiec - Rybnik",2,FFFFFF,000000
+76109_68700,S72,"Bielsko-Biała Główna - Racibórz",2,8C008C,FFFFFF
+76109_68205,S72,"Bielsko-Biała Główna - Rybnik",2,8C008C,FFFFFF
+68205_75903,S72,"Rybnik - Pszczyna",2,8C008C,FFFFFF
+68205_76109,S72,"Rybnik - Bielsko-Biała Główna",2,8C008C,FFFFFF
+68700_75903,S72,"Racibórz - Pszczyna",2,8C008C,FFFFFF
+68700_76109,S72,"Racibórz - Bielsko-Biała Główna",2,8C008C,FFFFFF
+68700_76604,S72/S5,"Racibórz - Żywiec",2,FFFFFF,000000
+69708_68403,S17,"Gliwice - Wodzisław Śląski",2,FFFFFF,000000
+69708_68205,S17,"Gliwice - Rybnik",2,FFFFFF,000000
+68205_69708,S17,"Rybnik - Gliwice",2,FFFFFF,000000
+68403_69708,S17,"Wodzisław Śląski - Gliwice",2,FFFFFF,000000
+73700_68148,S74,"Tychy - Orzesze Jaśkowice",2,FFFFFF,000000
+73700_68205,S74,"Tychy - Rybnik",2,FFFFFF,000000
+68205_73700,S74,"Rybnik - Tychy",2,FFFFFF,000000
+68148_73700,S74,"Orzesze Jaśkowice - Tychy",2,FFFFFF,000000
+68700_67900,S78,"Racibórz - Chałupki",2,828C96,FFFFFF
+67900_68700,S78,"Chałupki - Racibórz",2,828C96,FFFFFF
+73106_19430,S82,"Chorzów Batory - Zduńska Wola",2,FFFFFF,000000
+73312_19430,S82,"Katowice - Zduńska Wola",2,FFFFFF,000000
+19430_73106,S82,"Zduńska Wola - Chorzów Batory",2,FFFFFF,000000
+19430_73312,S82,"Zduńska Wola - Katowice",2,FFFFFF,000000
+76604_73312,S5,"Żywiec - Katowice",2,FFB900,FFFFFF
+67900_73312,S71,"Chałupki - Katowice",2,0096FF,FFFFFF
+73312_68700,S7,"Katowice - Racibórz",2,0096FF,FFFFFF
+77040_62653,S6/S1,"Wisła Głębce - Częstochowa",2,FFFFFF,000000
+77040_73312,S6,"Wisła Głębce - Katowice",2,009600,FFFFFF
+69708_77040,S76,"Gliwice - Wisła Głębce",2,FFFFFF,8A5438
+69708_76869,S75,"Gliwice - Zwardoń",2,FFFFFF,8A5438
+77040_68700,S77,"Wisła Głębce - Racibórz",2,FFFFFF,000000
+77040_69708,S76,"Wisła Głębce - Gliwice",2,FFFFFF,8A5438
+76869_69708,S75,"Zwardoń - Gliwice",2,FFFFFF,8A5438
+73312_77040,S6,"Katowice - Wisła Głębce",2,009600,FFFFFF
+62653_77040,S1/S6,"Częstochowa - Wisła Głębce",2,FFFFFF,000000
+73312_179223,S71,"Katowice - Bohumin",2,0096FF,FFFFFF
+68205_68403,S71,"Rybnik - Wodzisław Śląski",2,0096FF,FFFFFF
+73312_68403,S71,"Katowice - Wodzisław Śląski",2,0096FF,FFFFFF
+69062_68403,S71,"Mikołów - Wodzisław Śląski",2,0096FF,FFFFFF
+73312_69062,S71,"Katowice - Mikołów",2,0096FF,FFFFFF
+68403_73312,S71,"Wodzisław Śląski - Katowice",2,0096FF,FFFFFF
+179223_73312,S71,"Bohumin - Katowice",2,0096FF,FFFFFF
+68403_68205,S71,"Wodzisław Śląski - Rybnik",2,0096FF,FFFFFF
+68700_68205,S7,"Racibórz - Rybnik",2,0096FF,FFFFFF
+68700_69062,S7,"Racibórz - Mikołów",2,0096FF,FFFFFF
+73700_242839,S4,"Tychy - Tychy Lodowisko",2,FF7800,FFFFFF
+242839_73700,S4,"Tychy Lodowisko - Tychy",2,FF7800,FFFFFF
+76109_77040,S5/S6,"Bielsko-Biała Główna - Wisła Głębce",2,FFFFFF,000000
+76000_77040,S6,"Czechowice-Dziedzice - Wisła Głębce",2,009600,FFFFFF
+77040_76000,S6,"Wisła Głębce - Czechowice-Dziedzice",2,009600,FFFFFF
+77040_76109,S6/S5,"Wisła Głębce - Bielsko-Biała Główna",2,FFFFFF,000000
+76109_76869,S5,"Bielsko-Biała Główna - Zwardoń",2,FFB900,FFFFFF
+73312_76000,S5,"Katowice - Czechowice-Dziedzice",2,FFB900,FFFFFF
+76869_62653,S5/S1,"Zwardoń - Częstochowa",2,FFFFFF,000000
+76869_73700,S5,"Zwardoń - Tychy",2,FFB900,FFFFFF
+76869_76109,S5,"Zwardoń - Bielsko-Biała Główna",2,FFB900,FFFFFF
+62653_76869,S1/S5,"Częstochowa - Zwardoń",2,FFFFFF,000000
+76604_76109,S5,"Żywiec - Bielsko-Biała Główna",2,FFB900,FFFFFF
